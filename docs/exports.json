@@ -1,9 +1,11 @@
 [
   {
     "name": "createFetchHetznerCloudApi",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/features/cloud-compute/adapters/outbound/createFetchHetznerCloudApi.ts",
     "sourceLocation": {
@@ -11,13 +13,8 @@
       "line": 34,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
-    "relatedSymbols": [
-      "HetznerCloudApi",
-      "HetznerFetchApiOptions"
-    ],
+    "exportPaths": ["src/index.ts"],
+    "relatedSymbols": ["HetznerCloudApi", "HetznerFetchApiOptions"],
     "signatures": [
       {
         "label": "(options?: HetznerFetchApiOptions) => HetznerCloudApi",
@@ -38,9 +35,11 @@
   },
   {
     "name": "createInfraAdapter",
+    "title": null,
     "description": "Create the canonical Hetzner Cloud compute adapter.\n\nThe default composition uses the authenticated Cloud REST API and a shell-free SSH host-key\nprobe. Provider API and SSH credentials remain transient execution inputs.",
     "isReadme": true,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/features/cloud-compute/composition/createInfraAdapter.ts",
     "sourceLocation": {
@@ -48,12 +47,8 @@
       "line": 22,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
-    "relatedSymbols": [
-      "HetznerAdapterOptions"
-    ],
+    "exportPaths": ["src/index.ts"],
+    "relatedSymbols": ["HetznerAdapterOptions"],
     "signatures": [
       {
         "label": "(options?: HetznerAdapterOptions) => InfraComputeAdapter<\"hetzner\">",
@@ -74,9 +69,11 @@
   },
   {
     "name": "createNodeHetznerHostKeyProbe",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "function",
     "modulePath": "src/features/cloud-compute/adapters/outbound/createNodeHetznerHostKeyProbe.ts",
     "sourceLocation": {
@@ -84,12 +81,8 @@
       "line": 9,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
-    "relatedSymbols": [
-      "HetznerHostKeyProbe"
-    ],
+    "exportPaths": ["src/index.ts"],
+    "relatedSymbols": ["HetznerHostKeyProbe"],
     "signatures": [
       {
         "label": "() => HetznerHostKeyProbe",
@@ -103,9 +96,11 @@
   },
   {
     "name": "HetznerAdapterOptions",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/hetznerCompute.ts",
     "sourceLocation": {
@@ -113,13 +108,8 @@
       "line": 76,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
-    "relatedSymbols": [
-      "HetznerCloudApi",
-      "HetznerHostKeyProbe"
-    ],
+    "exportPaths": ["src/index.ts"],
+    "relatedSymbols": ["HetznerCloudApi", "HetznerHostKeyProbe"],
     "signatures": [],
     "members": [
       {
@@ -141,9 +131,11 @@
   },
   {
     "name": "HetznerCloudApi",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/hetznerCompute.ts",
     "sourceLocation": {
@@ -151,9 +143,7 @@
       "line": 48,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
+    "exportPaths": ["src/index.ts"],
     "relatedSymbols": [
       "HetznerCloudObservation",
       "HetznerDesiredCompute",
@@ -195,9 +185,11 @@
   },
   {
     "name": "HetznerCloudObservation",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/hetznerCompute.ts",
     "sourceLocation": {
@@ -205,12 +197,8 @@
       "line": 44,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
-    "relatedSymbols": [
-      "HetznerResourceObservation"
-    ],
+    "exportPaths": ["src/index.ts"],
+    "relatedSymbols": ["HetznerResourceObservation"],
     "signatures": [],
     "members": [
       {
@@ -225,9 +213,11 @@
   },
   {
     "name": "HetznerDesiredCompute",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/hetznerCompute.ts",
     "sourceLocation": {
@@ -235,12 +225,8 @@
       "line": 21,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
-    "relatedSymbols": [
-      "HetznerProjectIdentity"
-    ],
+    "exportPaths": ["src/index.ts"],
+    "relatedSymbols": ["HetznerProjectIdentity"],
     "signatures": [],
     "members": [
       {
@@ -325,9 +311,11 @@
   },
   {
     "name": "HetznerFetchApiOptions",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/hetznerCompute.ts",
     "sourceLocation": {
@@ -335,9 +323,7 @@
       "line": 81,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
+    "exportPaths": ["src/index.ts"],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -367,9 +353,11 @@
   },
   {
     "name": "HetznerHostKeyProbe",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/hetznerCompute.ts",
     "sourceLocation": {
@@ -377,9 +365,7 @@
       "line": 72,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
+    "exportPaths": ["src/index.ts"],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -395,9 +381,11 @@
   },
   {
     "name": "HetznerProjectIdentity",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/hetznerCompute.ts",
     "sourceLocation": {
@@ -405,9 +393,7 @@
       "line": 10,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
+    "exportPaths": ["src/index.ts"],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -430,9 +416,11 @@
   },
   {
     "name": "HetznerResourceId",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "unknown",
     "modulePath": "src/types/hetznerCompute.ts",
     "sourceLocation": {
@@ -440,9 +428,7 @@
       "line": 8,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
+    "exportPaths": ["src/index.ts"],
     "relatedSymbols": [],
     "signatures": [],
     "members": [],
@@ -450,9 +436,11 @@
   },
   {
     "name": "HetznerResourceObservation",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "type",
     "modulePath": "src/types/hetznerCompute.ts",
     "sourceLocation": {
@@ -460,12 +448,8 @@
       "line": 35,
       "column": 1
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
-    "relatedSymbols": [
-      "HetznerResourceId"
-    ],
+    "exportPaths": ["src/index.ts"],
+    "relatedSymbols": ["HetznerResourceId"],
     "signatures": [],
     "members": [
       {
@@ -515,9 +499,11 @@
   },
   {
     "name": "infraAdapterDescriptor",
+    "title": null,
     "description": null,
     "isReadme": false,
-    "examples": [],
+    "see": [],
+    "security": [],
     "kind": "value",
     "modulePath": "src/constants/infra.ts",
     "sourceLocation": {
@@ -525,9 +511,7 @@
       "line": 5,
       "column": 14
     },
-    "exportPaths": [
-      "src/index.ts"
-    ],
+    "exportPaths": ["src/index.ts"],
     "relatedSymbols": [],
     "signatures": [],
     "members": [],

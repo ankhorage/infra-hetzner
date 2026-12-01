@@ -43,7 +43,7 @@
     "typecheck": "bun x tsc --noEmit -p tsconfig.json",
     "check-types": "bun run typecheck",
     "test": "bun test src",
-    "docs": "paradox && ankhorage-prettier --write README.md paradox",
+    "docs": "paradox && ankhorage-prettier --write README.md docs",
     "prepack": "bun run build",
     "lint": "ankhorage-eslint . --max-warnings=0",
     "lint:fix": "ankhorage-eslint . --fix --max-warnings=0",
@@ -55,14 +55,14 @@
     "version-packages": "ankhorage-changeset version"
   },
   "dependencies": {
-    "@ankhorage/contracts": "^19.5.0"
+    "@ankhorage/contracts": "latest"
   },
   "devDependencies": {
-    "@ankhorage/devtools": "^2.3.26",
-    "@ankhorage/paradox": "^0.1.27",
-    "@types/bun": "^1.4.2",
-    "@types/node": "^26.6.5",
+    "@ankhorage/devtools": "^2.12.11",
+    "@ankhorage/paradox": "latest",
+    "@types/bun": "^1.4.5",
+    "@types/node": "^26.6.11",
     "typescript": "~6.0.3"
   },
-  "packageManager": "bun@1.4.2"
+  "packageManager": "bun@1.4.5"
 }
