@@ -1,6 +1,6 @@
 {
   "name": "@ankhorage/infra-hetzner",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Hetzner Cloud compute adapter for provider-neutral Ankhorage infrastructure.",
   "type": "module",
   "main": "./dist/index.js",

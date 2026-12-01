@@ -3,7 +3,7 @@
 
 # Ankhorage Hetzner Infrastructure
 
-![license: MIT](././docs/badges/license.svg) ![npm: v0.3.4](././docs/badges/npm.svg) ![runtime: bun](././docs/badges/runtime.svg) ![typescript: strict](././docs/badges/typescript.svg) ![eslint: checked](././docs/badges/eslint.svg) ![prettier: checked](././docs/badges/prettier.svg) ![build: checked](././docs/badges/build.svg) ![tests: configured](././docs/badges/tests.svg) ![paradox: warnings](././docs/badges/docs.svg)
+![license: MIT](././docs/badges/license.svg) ![npm: v0.3.5](././docs/badges/npm.svg) ![runtime: bun](././docs/badges/runtime.svg) ![typescript: strict](././docs/badges/typescript.svg) ![eslint: checked](././docs/badges/eslint.svg) ![prettier: checked](././docs/badges/prettier.svg) ![build: checked](././docs/badges/build.svg) ![tests: configured](././docs/badges/tests.svg) ![paradox: warnings](././docs/badges/docs.svg)
 
 Provides a Hetzner Cloud compute adapter with REST-backed lifecycle operations and shell-free SSH host verification.
 
