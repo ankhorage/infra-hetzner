@@ -1,5 +1,23 @@
 # @ankhorage/hetzner
 
+## 0.3.4
+
+### Patch Changes
+
+- 539c859: Update the published infrastructure contract and development toolchain dependencies.
+
+## 0.3.3
+
+### Patch Changes
+
+- 0d7d551: fix(infra): use the canonical Contracts adapter descriptor catalog
+
+## 0.3.2
+
+### Patch Changes
+
+- 6c86a81: Publish releases through npm Trusted Publishing instead of a bootstrap token.
+
 ## 0.3.1
 
 ### Patch Changes

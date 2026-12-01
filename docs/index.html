@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>@ankhorage/infra-hetzner • Paradox</title>
+    <title>Ankhorage Hetzner Infrastructure • Paradox</title>
     <style>
       :root {
         color-scheme: light;
@@ -184,9 +184,15 @@
     <div class="layout">
       <aside class="sidebar">
         <p class="muted">Generated with Paradox</p>
-        <h1>@ankhorage/infra-hetzner</h1>
-        <p>Hetzner Cloud compute adapter for provider-neutral Ankhorage infrastructure.</p>
-
+        <h1>Ankhorage Hetzner Infrastructure</h1>
+        <p>
+          Provides a Hetzner Cloud compute adapter with REST-backed lifecycle operations and
+          shell-free SSH host verification.
+        </p>
+        <p>
+          Translate provider-neutral compute intent into Hetzner Cloud server lifecycle behavior
+          without leaking provider credentials into portable state.
+        </p>
         <input id="search" class="search" type="search" placeholder="Search current view" />
         <nav aria-label="Documentation sections">
           <ul class="nav-list">
@@ -1380,9 +1386,9 @@
               <h3>Architecture overview</h3>
               <p class="muted"><code>diagrams/architecture-overview.mmd</code></p>
               <div class="mermaid">
-                graph TD package__ankhorage_infra_hetzner[&quot;@ankhorage/infra-hetzner&quot;]
-                entrypoint_src_index_ts[&quot;src/index.ts&quot;] package__ankhorage_infra_hetzner
-                --&gt; entrypoint_src_index_ts
+                graph TD package__ankhorage_infra_hetzner[&quot;Ankhorage Hetzner
+                Infrastructure&quot;] entrypoint_src_index_ts[&quot;src/index.ts&quot;]
+                package__ankhorage_infra_hetzner --&gt; entrypoint_src_index_ts
                 module_examples_basic_usage_index_ts[&quot;examples/basic-usage/index.ts&quot;]
                 package__ankhorage_infra_hetzner -.-&gt; module_examples_basic_usage_index_ts
                 module_examples_basic_usage_index_ts --&gt; module_dist_index_d_ts
@@ -1545,7 +1551,7 @@
                 <summary>View Mermaid source</summary>
                 <pre>
 graph TD
-  package__ankhorage_infra_hetzner[&quot;@ankhorage/infra-hetzner&quot;]
+  package__ankhorage_infra_hetzner[&quot;Ankhorage Hetzner Infrastructure&quot;]
   entrypoint_src_index_ts[&quot;src/index.ts&quot;]
   package__ankhorage_infra_hetzner --&gt; entrypoint_src_index_ts
   module_examples_basic_usage_index_ts[&quot;examples/basic-usage/index.ts&quot;]
@@ -2719,17 +2725,17 @@ sequenceDiagram
             </article>
             <article class="item" data-search="getSelection src/hetznerCompute.test.ts ">
               <h3>getSelection</h3>
-              <p class="muted"><code>src/hetznerCompute.test.ts:153:1</code></p>
+              <p class="muted"><code>src/hetznerCompute.test.ts:155:1</code></p>
               <p class="empty">No description available.</p>
             </article>
             <article class="item" data-search="destroyRequest src/hetznerCompute.test.ts ">
               <h3>destroyRequest</h3>
-              <p class="muted"><code>src/hetznerCompute.test.ts:159:1</code></p>
+              <p class="muted"><code>src/hetznerCompute.test.ts:161:1</code></p>
               <p class="empty">No description available.</p>
             </article>
             <article class="item" data-search="success src/hetznerCompute.test.ts ">
               <h3>success</h3>
-              <p class="muted"><code>src/hetznerCompute.test.ts:168:1</code></p>
+              <p class="muted"><code>src/hetznerCompute.test.ts:170:1</code></p>
               <p class="empty">No description available.</p>
             </article>
           </section>

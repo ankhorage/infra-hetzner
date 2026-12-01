@@ -6,7 +6,38 @@
 
 Package: `@ankhorage/infra-hetzner`
 
-Hetzner Cloud compute adapter for provider-neutral Ankhorage infrastructure.
+Title: Ankhorage Hetzner Infrastructure
+
+Provides a Hetzner Cloud compute adapter with REST-backed lifecycle operations and shell-free SSH host verification.
+
+Purpose: Translate provider-neutral compute intent into Hetzner Cloud server lifecycle behavior without leaking provider credentials into portable state.
+
+Audience:
+
+- Infrastructure hosts selecting Hetzner Cloud as a compute provider.
+- Operators provisioning provider-neutral compute targets on Hetzner.
+
+## Scope and boundaries
+
+Responsibilities:
+
+- Provision and manage Hetzner Cloud compute instances through the authenticated Cloud API.
+- Verify host reachability through a shell-free, host-key-aware SSH probe.
+- Map Hetzner lifecycle state and failures into provider-neutral compute results.
+
+Boundaries:
+
+- Does not define provider-neutral infrastructure contracts.
+- Does not deploy application workloads after compute provisioning.
+- Does not persist provider API tokens or SSH credentials in portable infrastructure state.
+
+Architecture role: A cloud compute adapter translating Infra compute operations to Hetzner Cloud and SSH boundaries.
+
+Architectural invariants:
+
+- Provider API and SSH credentials remain transient execution inputs.
+- SSH probing is shell-free and validates host identity.
+- Public results conform to the provider-neutral compute contract.
 
 ## Task authority and scope
 

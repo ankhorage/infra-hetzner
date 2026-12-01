@@ -1,7 +1,8 @@
 {
-  "packageName": "@ankhorage/infra-hetzner",
+  "packageName": "Ankhorage Hetzner Infrastructure",
   "packageId": "@ankhorage/infra-hetzner",
-  "description": "Hetzner Cloud compute adapter for provider-neutral Ankhorage infrastructure.",
+  "description": "Provides a Hetzner Cloud compute adapter with REST-backed lifecycle operations and shell-free SSH host verification.",
+  "purpose": "Translate provider-neutral compute intent into Hetzner Cloud server lifecycle behavior without leaking provider credentials into portable state.",
   "productDocumentation": null,
   "collaborators": true,
   "donation": {
@@ -17,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v0.3.1",
+      "value": "v0.3.4",
       "color": "cb3837"
     },
     {
@@ -1395,7 +1396,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/hetznerCompute.test.ts",
-        "line": 153,
+        "line": 155,
         "column": 1
       }
     },
@@ -1406,7 +1407,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/hetznerCompute.test.ts",
-        "line": 159,
+        "line": 161,
         "column": 1
       }
     },
@@ -1417,7 +1418,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/hetznerCompute.test.ts",
-        "line": 168,
+        "line": 170,
         "column": 1
       }
     }
@@ -1888,7 +1889,19 @@
         "sourcePath": "src/hetznerCompute.test.ts"
       },
       {
+        "fromSymbol": "findAsync",
+        "toSymbol": "success",
+        "callExpression": "success",
+        "sourcePath": "src/hetznerCompute.test.ts"
+      },
+      {
         "fromSymbol": "resolveAsync",
+        "toSymbol": "success",
+        "callExpression": "success",
+        "sourcePath": "src/hetznerCompute.test.ts"
+      },
+      {
+        "fromSymbol": "persistAsync",
         "toSymbol": "success",
         "callExpression": "success",
         "sourcePath": "src/hetznerCompute.test.ts"
